@@ -1,0 +1,6 @@
+path: datasets/llvip
+train: visible/train
+val: visible/test
+test: visible/test
+nc: 1
+names: [person]

@@ -1,0 +1,6 @@
+path: datasets/m3fd_gcb
+train: visible/train
+val: visible/val
+test: visible/test
+nc: 6
+names: [People, Car, Bus, Motorcycle, Lamp, Truck]

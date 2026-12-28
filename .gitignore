@@ -1,0 +1,5 @@
+/datasets/
+/runs/
+*.pt
+!/weights/yolo26?.pt
+__pycache__/
